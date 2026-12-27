@@ -2,7 +2,7 @@
 
 An original 2D optical-reflection puzzle game inspired by **Inti Raymi**, the ancient Inca Festival of the Sun celebrated in Cusco, Peru. Channel a live sunbeam through sacred courtyards using rotatable bronze mirrors, crystal beam-splitters, and timed stone gates to ignite every ceremonial brazier before sunset.
 
-🔗 **Play Live:** [<your-live-netlify-url>](<your-live-netlify-url>)
+🔗 **Play Live:** https://precious-florentine-6f4b1b.netlify.app/
 
 ---
 
